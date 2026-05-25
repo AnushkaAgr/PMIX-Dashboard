@@ -2,6 +2,7 @@
   "name": "pmix-app",
   "version": "1.0.0",
   "scripts": {
+    "start": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
     "dev:server": "node server/start.js",
     "dev:client": "cd client && npm run dev",
